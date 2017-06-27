@@ -5,6 +5,7 @@ Type : GET .
 URL  : /admin/checkStatus . 
 
 
+
 ### Merchant Payment Details Summary
 
 To get the merchant over all payment detail summary
