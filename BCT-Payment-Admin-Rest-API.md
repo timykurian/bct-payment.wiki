@@ -41,14 +41,34 @@ To get merchant's  summary details on
 Type: GET 
 URL : /admin/merchant/{merchantId}/dashboard/summary
 
-  ### 
+### Merchant's Subscriptions
+
+List Merchant's subscription 
 
 Type : GET 
 URL : /admin//merchant/{merchantId}/dashboard/subscriptions
 
+### Merchant's refunds
+
+List Merchant's refunds
 
 Type : GET 
-URL : /admin//merchant/{merchantId}/dashboard/subscriptions
+URL : /admin//merchant/{merchantId}/dashboard/refunds
+
+### Stop Recurring
+
+To stop the recurring of the given order number
+
+Type : GET 
+URL : /admin//merchant/{merchantId}/stopRecurring/{orderno}
+
+### List Merchant's Stopped Recurring Transactions
+
+To list merchant's stopped recurring transactions 
+
+Type : GET 
+URL  : /admin//merchant/0/dashboard/recurringStoppedTransactions
+
 
 
 
