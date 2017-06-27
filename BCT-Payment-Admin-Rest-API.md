@@ -1,9 +1,8 @@
 ### Check the Status of the system
-We can call the below REST URL to see the running status of the system 
+We can call the below REST URL to see the running status of the system  
 
-[[
 Type : GET 
-URL  : /admin/checkStatus ]]
+URL  : /admin/checkStatus
 
 ### Merchant Payment Details Summary
 
