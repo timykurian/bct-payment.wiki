@@ -1,8 +1,9 @@
 ### Check the Status of the system
 We can call the below REST URL to see the running status of the system 
-    
-Type : GET . 
-URL  : /admin/checkStatus . 
+``
+
+Type : GET 
+URL  : /admin/checkStatus
 
 
 
