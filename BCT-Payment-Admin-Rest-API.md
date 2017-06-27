@@ -1,5 +1,6 @@
 ### Check the Status of the system
 We can call the below REST URL to see the running status of the system 
+
 Type : GET 
 URL  : /admin/checkStatus
  
@@ -29,6 +30,27 @@ URL  : /admin/merchant/{merchantId}/refund/{orderno}
 To get the details of the given order number 
 Type : GET 
 URL  : /admin/merchant/{merchantId}/paymentDetails/{orderno}
+
+### Dashboard Summary
+
+To get merchant's  summary details on 
+1.Total Transactions
+2.Total Subscriptions
+3.Total Refunds
+4.Total number of Recurring Stopped So far
+Type: GET 
+URL : /admin/merchant/{merchantId}/dashboard/summary
+
+  ### 
+
+Type : GET 
+URL : /admin//merchant/{merchantId}/dashboard/subscriptions
+
+
+Type : GET 
+URL : /admin//merchant/{merchantId}/dashboard/subscriptions
+
+
 
 
 
