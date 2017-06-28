@@ -35,7 +35,10 @@ To get the details of the given order number
 
 ### Dashboard Summary
 
-To get merchant's summary details on 1.Total Transactions 2.Total Subscriptions 3.Total Refunds 4.Total number of Recurring Stopped So far Type: GET URL : /admin/merchant/{merchantId}/dashboard/summary
+To get merchant's summary details on 1.Total Transactions 2.Total Subscriptions 3.Total Refunds 4.Total number of Recurring Stopped So far 
+
+Type: GET 
+URL : http://192.168.14.65:8080/bctpayadmin/admin/merchant/{merchantId}/dashboard/summary
 
 ### Merchant's Subscriptions
 
